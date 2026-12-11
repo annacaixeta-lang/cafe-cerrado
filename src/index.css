@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+/* Modo escuro controlado pela classe .dark no <html> (em vez do tema do sistema) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens próprios: geram bg-marca-500, text-marca-700, font-titulo... */
+@theme {
+  --color-marca-50: oklch(0.97 0.02 70);
+  --color-marca-100: oklch(0.93 0.04 70);
+  --color-marca-300: oklch(0.78 0.08 65);
+  --color-marca-500: oklch(0.55 0.1 55);
+  --color-marca-600: oklch(0.47 0.09 55);
+  --color-marca-700: oklch(0.4 0.08 55);
+  --color-marca-900: oklch(0.25 0.05 55);
+  --font-titulo: 'Fraunces', Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-marca-50 text-marca-900 antialiased dark:bg-stone-900 dark:text-stone-100;
+  }
+
+  /* Foco visível para quem navega pelo teclado (acessibilidade) */
+  :focus-visible {
+    outline: 2px solid var(--color-marca-500);
+    outline-offset: 2px;
+  }
+  .dark :focus-visible {
+    outline-color: var(--color-marca-300);
+  }
+}
