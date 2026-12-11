@@ -2,13 +2,9 @@
 
 Atividade 4 — Tecnologias para Interfaces de Aplicações Web (ADS · IFTM Uberaba Parque Tecnológico).
 
-- **Site publicado:** _(cole aqui o link da Vercel/Netlify)_
-- **Repositório:** _(cole aqui o link do GitHub)_
+- **Site publicado:** https://cafe-cerrado.vercel.app
+- **Repositório:** https://github.com/annacaixeta-lang/cafe-cerrado
 - **Tema:** cafés especiais do Cerrado Mineiro (10 produtos em 3 categorias)
-
-## Prints
-
-_(adicione aqui prints: catálogo, detalhe do produto, carrinho, modo escuro e celular)_
 
 ## Tecnologias
 
