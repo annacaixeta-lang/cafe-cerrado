@@ -6,6 +6,10 @@ Atividade 4 — Tecnologias para Interfaces de Aplicações Web (ADS · IFTM Ube
 - **Repositório:** https://github.com/annacaixeta-lang/cafe-cerrado
 - **Tema:** cafés especiais do Cerrado Mineiro (10 produtos em 3 categorias)
 
+## Prints
+![Catálogo](prints/1796955417788_image.png)
+![Carrinho](prints/1796955430478_image.png)
+![Celular](prints/1796955567480_image.png)
 ## Tecnologias
 
 React 19 · TypeScript · Vite · React Router · Tailwind CSS v4
